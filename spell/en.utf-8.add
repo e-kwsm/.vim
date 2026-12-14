@@ -716,6 +716,7 @@ GPGPU
 GPR
 gprof/=
 graphene
+grayscale/1
 gridwise
 Grignard
 Grimme
@@ -1114,6 +1115,8 @@ nanocubes
 nanofiber
 nanofibers
 nanomachine
+nanometer
+nanometers
 nanoribbon
 nanorod
 nanosheet
@@ -1305,6 +1308,10 @@ phthalein
 phthalocyanine
 physisorbed
 physisorption
+picometer
+picometers
+picometre/4
+picometres/4
 picosecond
 PID
 piezoluminescence
